@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="keywords" content="will be Updated">
+	<meta name="description" content="will be Updated">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Inbox25</title>
+	
+    <link href="css/Font Awesome/css/font-awesome.css" rel="stylesheet">
+    <!--<link href="fonts/kevin-inbox25/styles.css" rel="stylesheet">-->
+    <link href="fonts/inbox25/styles.css" rel="stylesheet">
+    <link href="css/normalizer.css" rel="stylesheet">
+    <!-- Bootstrap -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+    
+    <link href="images/sprites.css" rel="stylesheet">
+	
+	<link href="css/magnific-popup.css" rel="stylesheet">
+    
+    <link href="css/style.css" rel="stylesheet">
+    <link href="css/device-control.css" rel="stylesheet">
+    <!--<link href="BackUp/21 January 10 AM/css/style.css" rel="stylesheet">-->
+    <link rel="icon" type="image/png" href="Images/favicon.png">
+
+    <!-- HTML5 shim and Respond.js for IE8 support of HTML5 elements and media queries -->
+    <!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
+    <!--[if lt IE 9]>
+      <script src="https://oss.maxcdn.com/html5shiv/3.7.2/html5shiv.min.js"></script>
+      <script src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>
+    <![endif]-->
+    <script src="//use.typekit.net/akd5zey.js"></script>
+	<script>try{Typekit.load();}catch(e){}</script>
+  </head>
+  <body>
+  	<div class="login_area">	
+	
+		<div class="login_box text-center">
+			<a href="index.html" class="logo_gray"><img src="images/logo-gray.png" alt="Inbox25"></a>
+			<form class="login_form" action="login.php" method="post">
+				<div class="form-group">
+					<input type="text" class="form-control" name="username" placeholder="Username">
+					<a href="#">Forgot?</a>
+				</div>
+				<div class="form-group">
+					<input type="password" class="form-control" name="password" placeholder="Password">
+					<a href="#">Forgot?</a>
+				</div>
+				<div class="form-group">
+					<input type="submit" class="form-control submit_button" value="Login">
+				</div>
+			</form>
+			<p>Don't have an account ? <a href="sign_up.html">Sign Up &gt; </a></p>
+	
+		</div> <!-- end .login_area --> 	
+  
+  	</div>
+	
+	<div class="login_footer">
+		<div class="container">
+		
+				<div class="news_group">
+					<div class="date">Dec. 31, 2015 </div>
+					<div class="info">
+						<a href="#">Introducing: Social Connect</a>
+						<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi ut mauris ligula. Duis sapien turpis, pellentesque ac mi vel, imperdiet fringilla erat. Morbi tempus ut ipsum at lobortis. Integer finibus nisl eu velit laoreet, a aliquam libero accumsan. Sed a rhoncus est.</p>
+					</div>
+				</div>
+				<div class="news_group">
+					<div class="date">Dec. 25, 2015 </div>
+					<div class="info">
+						<a href="#">Introducing: Social Connect</a>
+						<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi ut mauris ligula. Duis sapien turpis, pellentesque ac mi vel, imperdiet fringilla erat. Morbi tempus ut ipsum at lobortis. Integer finibus nisl eu velit laoreet, a aliquam libero accumsan. Sed a rhoncus est.</p>
+					</div>
+				</div>
+				
+				<div class="copyright text-center">
+					©2015 INBOX25. All Rights Reserved. <a href="#">Privacy Policy</a> and <a href="#">Terms of Service</a>
+				</div>
+				
+		</div>
+	</div>
+  <!--scroll to top-->
+  <a href="#" class="scrollUp" title="Go To Top">
+  	<i class="fa fa-chevron-up"></i>
+  </a>
+    
+
+    <!-- jQuery (necessary for Bootstrap's JavaScript plugins) -->
+    
+    <!--
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.min.js"></script>
+    <script src="//code.jquery.com/jquery-migrate-1.2.1.min.js"></script>
+    -->
+    <!--offline jquery in developing mode-->
+    <script src="js/jquery-1.11.2.js"></script>
+    <script src="js/jquery-migrate-1.2.1.min.js"></script>
+    <script src="js/jquery.matchHeight-min.js"></script>
+    <script src="js/jquery.easing.min.js"></script>
+    <!-- Include all compiled plugins (below), or include individual files as needed -->
+    <script src="js/bootstrap.min.js"></script>
+    <!--Other necessary script-->   
+	<script src="js/jquery.magnific-popup.js"></script>
+    <!--<script src="js/jquery.flexverticalcenter.js"></script>-->
+    <script src="js/Bootstrap_sliding_tab.js"></script>
+    <script src="js/jquery.lettering-0.6.1.min.js"></script>
+    <script src="js/jquery.localscroll-1.2.js"></script>
+    <script src="js/jquery.scrollTo-1.4.3.1-min.js"></script>
+    <script src="js/TweenMax.min.js"></script>
+    <script src="js/jquery.superscrollorama.js"></script>
+	
+	<!--smooth scrolling for webkit engine-->
+	<script src="js/jquery.mousewheel.min.js"></script>
+	<script src="js/jquery.simplr.smoothscroll.min.js"></script>
+	<script src="js/jquery.smoothwheel.js"></script>  
+    
+    <script src="js/jquery.videoBG.js"></script>
+    <script src="js/script.js"></script>
+    <script>
+    	$(window).load(function(e) {
+			TweenLite.set(".middle_area", {visibility:"visible"});
+			TweenLite.set("#scroll_next", {visibility:"visible"});
+			
+            var $demoText = $("#title-line1");
+				$demoText.html( $demoText.html().replace(/./g, "<span>$&</span>").replace(/\s/g, "&nbsp;"));
+				TweenMax.staggerFromTo( $demoText.find("span"), 0.4, {autoAlpha:0, color:"black"}, {autoAlpha:1, color:"white"}, 0.1);
+				TweenMax.fromTo("#title-line2", 1.8, {scale:0}, { scale:1, force3D:true, delay:3, ease: Circ.easeOut});
+				TweenMax.fromTo("#bottom_link_1", 1.5, {bottom:-300, visibility: 'hidden'}, {bottom:0, scale:1, visibility: 'visible', delay:4.5});
+				TweenMax.fromTo("#bottom_link_2", 1.5, {bottom:-300, visibility: 'hidden'}, {bottom:0, scale:1, visibility: 'visible', delay:5});
+				TweenMax.fromTo("#scroll_next a", 0.8, {bottom:-200, visibility: 'hidden'}, {bottom:25, scale:1, visibility: 'visible', delay:5.5});
+				
+        });
+		$(document).ready(function(e) {
+			/*if ($.browser.webkit) {
+			  $.srSmoothscroll();
+			}*/
+			/*$("body").smoothWheel();*/
+			$(".login_box .form-group .form-control").focusin(function(e) {
+				$(this).parent('.form-group').find('a').hide();
+			});
+			$(".login_box .form-group .form-control").focusout(function(e) {
+				$(this).parent('.form-group').find('a').show();
+			});
+
+		});
+    </script>
+  </body>
+</html>

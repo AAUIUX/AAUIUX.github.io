@@ -1,0 +1,8 @@
+body{background:#AD1D1F; margin:200px; padding:0; font-family:Arial, Gotham, Helvetica, sans-serif}
+	.logo{
+		background:url(../Images/icon_index.png) no-repeat -240px -275px;
+		height:280px;
+		margin:0;
+		width:280px;
+	}
+	header{height:300px;}

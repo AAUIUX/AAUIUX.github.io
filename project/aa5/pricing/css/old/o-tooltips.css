@@ -1,0 +1,26 @@
+
+.slider-tooltip {
+    position: absolute;
+    width: 350px;
+    background-color: rgba(0, 0, 0, 0.8);
+    border: 1px solid #333;
+    color: #fff;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    font-size: 16px !important;
+    -webkit-box-shadow: 7px 7px 5px rgba(50, 50, 50, 0.35);
+    -moz-box-shadow:    7px 7px 5px rgba(50, 50, 50, 0.35);
+    box-shadow:         7px 7px 5px rgba(50, 50, 50, 0.35);
+    text-shadow: none;
+    border-radius: 8px;
+    -moz-border-radius: 8px;
+    -webkit-border-radius: 8px;
+}
+
+.slider-tooltip h1 {
+    margin: 0 0 0 0;
+    margin-bottom: 5px;
+    padding: 4px 0 4px 0;
+    border-bottom: 1px solid #fafafa;
+    font-size: 20px;
+}

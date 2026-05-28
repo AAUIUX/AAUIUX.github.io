@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Home</title>
+  <meta charset="utf-8">
+  <meta name = "format-detection" content = "telephone=no" />
+  <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" href="css/grid.css">
+  <link rel="stylesheet" href="css/stellar.css">
+  <link rel="stylesheet" href="css/camera.css">
+  <link rel="stylesheet" href="css/touchTouch.css">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/jquery.js"></script>
+  <script src="js/jquery-migrate-1.2.1.js"></script>
+  <script src="js/camera.js"></script>
+  <script src="js/touchTouch.jquery.js"></script>
+  <!--[if (gt IE 9)|!(IE)]><!-->
+  <script src="js/camera-mobile.js"></script>
+  <script src="js/wow/wow.js"></script>
+  <script>
+    $(document).ready(function () {
+      if ($('html').hasClass('desktop')) {
+        new WOW().init();
+      }
+    });
+  </script>
+  <!--<![endif]-->
+  <script>
+    $(document).ready(function () {
+      $('#camera_wrap').camera({
+        loader: true,
+        pagination: true,
+        minHeight: '400px',
+        thumbnails: false,
+        height: '47.57575757575758%',
+        caption: true,
+        navigation: false,
+        fx: 'simpleFade',
+        onLoaded: function() {
+          $('.slider-wrapper')[0].style.height = 'auto';
+        }
+      });
+      $('.gallery a').touchTouch();
+    });
+  </script>
+  <!--[if lt IE 9]>
+  <script src="js/html5shiv.js"></script>
+  <div id="ie6-alert" style="width: 100%; text-align:center;">
+    <img src="http://beatie6.frontcube.com/images/ie6.jpg" alt="Upgrade IE 6" width="640" height="344" border="0" usemap="#Map" longdesc="http://die6.frontcube.com" />
+    <map name="Map" id="Map"><area shape="rect" coords="496,201,604,329" href="http://www.microsoft.com/windows/internet-explorer/default.aspx" target="_blank" alt="Download Interent Explorer" /><area shape="rect" coords="380,201,488,329" href="http://www.apple.com/safari/download/" target="_blank" alt="Download Apple Safari" /><area shape="rect" coords="268,202,376,330" href="http://www.opera.com/download/" target="_blank" alt="Download Opera" /><area shape="rect" coords="155,202,263,330" href="http://www.mozilla.com/" target="_blank" alt="Download Firefox" />
+      <area shape="rect" coords="35,201,143,329" href="http://www.google.com/chrome" target="_blank" alt="Download Google Chrome" />
+    </map>
+  </div>
+  <![endif]-->
+</head>
+
+
+<body>
+
+<!--========================================================
+                          HEADER
+=========================================================-->
+<header id="header">
+  <div id="stuck_container">
+    <div class="container">
+      <div class="row">
+        <div class="grid_12">
+          <div class="wrapper">
+            <h1>
+              <a href="index.html"><img src="images/logo.png" alt="logo" />
+              </a>
+            </h1>
+            <nav>
+              <ul class="sf-menu">
+                <li class="current"><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a>
+                  <!--<ul>
+                    <li><a href="#">Lorem ipsum</a></li>
+                    <li><a href="#">Conse ctetur</a>
+                      <ul>
+                        <li><a href="#">Pellentesque sed</a></li>
+                        <li><a href="#">Aliquam congue ferm</a></li>
+                        <li><a href="#">Mauris accum</a></li>
+                      </ul>
+                    </li>
+                    <li><a href="#">Do eiusmod</a></li>
+                    <li><a href="#">Incididunt</a></li>
+                    <li><a href="#">Et dolore</a></li>
+                    <li><a href="#">Ut enim ad minim</a></li>
+                  </ul>-->
+                </li>
+                <li><a href="#">Products</a></li>
+                <li><a href="#">TRC Territory</a></li>
+                <li><a href="#">New Fujitsu Products</a></li>
+                <li><a href="#">Contact</a></li>
+              </ul>
+              <div class="clearfix"></div>
+            </nav>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+
+<!--========================================================
+                          CONTENT
+=========================================================-->
+<section id="content">
+  <div class="stellar-block sixth" data-stellar-background-ratio="0.5"></div>
+  <div class="slider-wrapper">
+    <div id="camera_wrap">
+      <div data-src="images/slider1_v2.png">
+        <div class="caption fadeIn">
+          <div class="stellar-block sixth" data-stellar-background-ratio="0.5">
+          </div>
+        </div>
+      </div>
+      <div data-src="images/slider2.png">
+        <div class="caption fadeIn">
+          <div class="stellar-block sixth" data-stellar-background-ratio="0.5">
+          </div>
+        </div>
+      </div>
+      <div data-src="images/slider3.png">
+        <div class="caption fadeIn"></div>
+      </div>
+    </div>
+    <div class="clearfix"></div>
+  </div>
+  <div class="wrapper1">
+    <div class="stellar-block fifth" data-stellar-background-ratio="0.5">
+      <div class="container">
+        <div class="row">
+          <div class="grid_6">
+            <div class="box1 wow fadeIn" data-wow-duration="1s" data-wow-delay="0.1s">
+              <div class="heading1">
+                <h2>trc sales</h2>
+              </div>
+              <p>Lorem ipsum dolor sit amet conse ctetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.  Lorem ipsum dolor sit amet conse ctetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit.</p>
+            </div>
+          </div>
+          <div class="grid_6">
+            <div class="box1 wow fadeIn" data-wow-duration="1s" data-wow-delay="0.2s">
+              <div class="heading1">
+                <h2>our commitment</h2>
+              </div>
+              <p>Lorem ipsum dolor sit amet conse ctetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.  Lorem ipsum dolor sit amet conse ctetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="wrapper2">
+    <div class="stellar-block first" data-background-ratio="0.5">
+      <div class="banner1">
+        <div class="container">
+          <div class="row">
+            <div class="grid_12">
+              <blockquote class="blockquote1">
+                <div class="slogan">
+                  <span class="first wow fadeInUp" data-wow-duration="1s" data-wow-delay="0.1s">if your looking for</span>
+                  <span class="second wow fadeInUp" data-wow-duration="1s" data-wow-delay="0.2s">high quality hvac/r</span>
+                <span class="third wow fadeInUp" data-wow-duration="1s" data-wow-delay="0.3s">you've come to the right place!</span></div>
+              </blockquote>
+              <p class="wow fadeIn" data-wow-duration="1s" data-wow-delay="0.4s">Lorem ipsum dolor sit amet conse ctetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.  Lorem ipsum dolor sit amet conse ctetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="wrapper3">
+    <div class="stellar-block second" data-stellar-background-ratio="0.5">
+      <div class="banner2">
+        <div class="container">
+          <div class="row">
+            <div class="grid_12">
+              <div class="heading2 wow fadeIn" data-wow-duration="1s" data-wow-delay="0.1s">
+                <h2>top manufacturers</h2>
+              </div>
+            </div>
+          </div>
+          <div class="row">
+            <div class="grid_4">
+              <div class="box2 wow fadeInUp" data-wow-duration="1s" data-wow-delay="0.1s">
+                <h3>
+                  <a href="#">American Metal </a>
+                </h3>
+                <p>Lorem ipsum dolor sit amet conse ctetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Lorem ipsum dolor sit amet.</p>
+                <a class="btn-default" href="#">Learn More</a>
+              </div>
+            </div>
+            <div class="grid_4">
+              <div class="box2 wow fadeInUp" data-wow-duration="1s" data-wow-delay="0.2s">
+                <h3>
+                  <a href="#">Amerivent</a>
+                </h3>
+                <p>Lorem ipsum dolor sit amet conse ctetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Lorem ipsum dolor sit amet.</p>
+                <a class="btn-default" href="#">Learn more</a>
+              </div>
+            </div>
+            <div class="grid_4">
+              <div class="box2 wow fadeInUp" data-wow-duration="1s" data-wow-delay="0.3s">
+                <h3>
+                  <a href="#">Lima Register</a>
+                </h3>
+                <p>Lorem ipsum dolor sit amet conse ctetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Lorem ipsum dolor sit amet.</p>
+                <a class="btn-default" href="#">Learn more</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="wrapper4">
+    <div class="container">
+      <div class="row">
+        <div class="grid_12">
+  
+          <h2 class="wow fadeIn" data-wow-duration="1s" data-wow-delay="0.1s">our people</h2>
+        </div>
+      </div>
+      <div class="row">
+        <div class="grid_12">
+          <div class="box3 gallery">
+             <div class="gallery_image wow fadeIn" data-wow-duration="1s" data-wow-delay="0.1s">
+              <a href="images/gallery1.jpg">
+                <img src="images/page1_img3.png" alt=""/>
+                <div class="gallery_icon"><i class="fa fa-search-plus"></i></div>
+              </a>
+            </div>
+             <div class="gallery_image wow fadeIn" data-wow-duration="1s" data-wow-delay="0.2s">
+              <a href="images/gallery2.jpg">
+                <img src="images/page1_img4.png" alt=""/>
+                <div class="gallery_icon"><i class="fa fa-search-plus"></i></div>
+              </a>
+            </div>
+             <div class="gallery_image wow fadeIn" data-wow-duration="1s" data-wow-delay="0.3s">
+              <a href="images/gallery3.jpg">
+                <img src="images/page1_img5.png" alt=""/>
+                <div class="gallery_icon"><i class="fa fa-search-plus"></i></div>
+              </a>
+            </div>
+             <div class="gallery_image wow fadeIn" data-wow-duration="1s" data-wow-delay="0.4s">
+              <a href="images/gallery4.jpg">
+                <img src="images/page1_img6.png" alt=""/>
+                <div class="gallery_icon"><i class="fa fa-search-plus"></i></div>
+              </a>
+            </div>
+             <div class="gallery_image wow fadeIn" data-wow-duration="1s" data-wow-delay="0.5s">
+              <a href="images/gallery5.jpg">
+                <img src="images/page1_img7.png" alt=""/>
+                <div class="gallery_icon"><i class="fa fa-search-plus"></i></div>
+              </a>
+            </div>
+             <div class="gallery_image wow fadeIn" data-wow-duration="1s" data-wow-delay="0.6s">
+              <a href="images/gallery6.jpg">
+                <img src="images/page1_img8.png" alt=""/>
+                <div class="gallery_icon"><i class="fa fa-search-plus"></i></div>
+              </a>
+            </div>
+             <div class="gallery_image wow fadeIn" data-wow-duration="1s" data-wow-delay="0.7s">
+              <a href="images/gallery7.jpg">
+                <img src="images/page1_img9.png" alt=""/>
+                <div class="gallery_icon"><i class="fa fa-search-plus"></i></div>
+              </a>
+            </div>
+             <div class="gallery_image wow fadeIn" data-wow-duration="1s" data-wow-delay="0.8s">
+              <a href="images/gallery8.jpg">
+                <img src="images/page1_img10.png" alt=""/>
+                <div class="gallery_icon"><i class="fa fa-search-plus"></i></div>
+              </a>
+            </div>
+             <div class="gallery_image wow fadeIn" data-wow-duration="1s" data-wow-delay="0.9s">
+              <a href="images/gallery9.jpg">
+                <img src="images/page1_img11.png" alt=""/>
+                <div class="gallery_icon"><i class="fa fa-search-plus"></i></div>
+              </a>
+            </div>
+
+            <div class="clearfix"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="wrapper5">
+    <div class="stellar-block third" data-stellar-background-ratio="0.5">
+      <div class="container">
+        <div class="row">
+          <div class="grid_7">
+            <blockquote class="blockquote2 wow fadeInUp" data-wow-duration="1s" data-wow-delay="0.1s">
+              <cite>Lorem ipsum dolor sit amet conse ctetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit.</cite>
+              <a class="by" href="#">- Voluptate velit esse cillum dolore eu f</a>
+            </blockquote>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!--========================================================
+                          FOOTER
+=========================================================-->
+<footer id="footer">
+  <div class="stellar-block fourth" data-stellar-background-ratio="0.5">
+    <div class="wrapper">
+      <div class="container">
+        <div class="row">
+          <div class="grid_9">
+            <ul class="footer_menu wow fadeInDown" data-wow-duration="1s" data-wow-delay="0.1s">
+              <li class="current">
+                <a href="index.html">Home</a>
+              </li>
+              <li>
+                <a href="#">About Us</a>
+              </li>
+              <li>
+                <a href="#">Products</a>
+              </li>
+              <li>
+                <a href="#">TRC Territory</a>
+              </li>
+              <li>
+                <a href="#">New Fujitsu Products</a>
+              </li>
+              <li>
+                <a href="#">Contact</a>
+              </li>
+            </ul>
+            <p class="wow fadeIn" data-wow-duration="1s" data-wow-delay="0.2s">Lorem ipsum dolor sit amet conse ctetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Lorem ipsum dolor sit amet.</p>
+          </div>
+          <div class="grid_3">
+            <ul class="socials1 wow fadeInDown" data-wow-duration="1s" data-wow-delay="0.3s">
+              <li>
+                <span class="socials-triangle1"></span><a href="#"><i class="fa fa-facebook"></i></a>
+              </li>
+              <li>
+                <span class="socials-triangle2"></span><a href="#"><i class="fa fa-twitter"></i></a>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="row">
+          <div class="grid_12">
+            <div class="privacy-block wow fadeInUp" data-wow-duration="1s" data-wow-delay="0.4s">
+              <a href="index.html">TRC Sales</a> &copy; <span id="copyright-year"></span> 
+               Website by<a rel="nofollow" href="http://www.vuria.com" target="_blank">Vuria</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>

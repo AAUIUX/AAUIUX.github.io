@@ -1,0 +1,380 @@
+/*
+
+	Css Author: 	Ariful Ahsan
+		   In Elance : https://www.elance.com/s/spondon_ahsan/
+		   In Odesk : https://www.odesk.com/o/profiles/users/_~01f5d13a4660a9e535/
+		   
+	Website: 				
+	
+	This file contains any additional responsive 
+	styles may need to add to allow the website 
+	to flow more smoothly across more device.
+
+*/
+
+
+/* ==============================================================================
+/* ====== From 320 to 479 px (poor mobile)
+/* ============================================================================= */
+@media (min-width: 300px) and (max-width: 479px){
+	
+}
+@media (max-width: 500px){
+	/*login page*/
+	.login_box{
+		width:96%;
+		padding:15px 20px;
+	}
+	.site_monitoring_list li{
+		width:100% !important;
+	}
+}
+
+
+/* ==============================================================================
+/* =====SPECIAL BEAUTIFYING FOR MAX 600 PX
+/* ============================================================================= */
+@media (max-width: 600px){
+	body{
+		overflow-x:hidden;
+	}
+	
+	#top_header .logo-box{
+		width:100%;
+		padding-bottom:0;
+	}
+	#login_dropdown{
+		width:100%;
+	}
+	#top_header .top_bar{
+		height: 110px;	
+	}
+	#login_dropdown #signup_button,
+	#login_dropdown .login_button,
+	#login_dropdown .dropdown_botton{
+		margin-top:5px;
+	}
+	
+	#top_bar_navigation_menu{
+		top: 110px;
+	}
+	#top_header .middle_area h2{
+		font-size:2.8em;
+		margin:30px 0;
+	}
+	#top_header .middle_area h3 {font-size:1.3em;}
+	#top_header .middle_area h3 {font-size:1em;}
+	/*#top_header .bottom_area{margin-top:30px;}*/
+	#top_header .bottom_area a{
+		font-size:1em;
+		padding:8px 30px;
+	}
+	
+	
+	#call_and_started ul li,
+	#webinar ul li{float:none;}
+	#call_and_started ul li a,
+	#webinar ul li a{
+		display:block;
+		width:260px;
+		padding:12px 0;
+		margin-bottom:15px;
+		margin-right:0 !important;
+	}
+	
+	
+}
+
+/* ==============================================================================
+/* ====== PRIMARY MOBILE ELEMENTS & STYLES
+/* ============================================================================= */
+@media (max-width: 767px){
+	#top_header .middle_area h2{font-size:2.4em;}
+	#top_header .bottom_area a{
+		display:block;
+		margin:0 auto 20px auto !important;
+		width:250px;	
+	}
+	
+	/*.modefied_links_in_detail_panel*/
+	.modefied_links_in_detail_panel li{
+		float:none;
+		margin:12px 0;
+	}
+	/*.modefied_links_in_detail_panel span{display:none;}*/
+	
+	.touchpoint_list li{
+		width:50%;
+	}
+	
+	.analyticsMetricsMiddleArea ul li{float:none;}
+	
+	#video_modal{
+		padding-top:15px;
+	}
+	.site_monitoring_list li{
+		width:50%;
+	}
+	.site_monitoring_list li:nth-of-type(5){
+		width:100%;
+	}
+
+}
+/* ==============================================================================
+/* ====== TABLET + SMALL DESKTOP
+/* ============================================================================= */
+@media (min-width: 768px) {
+	
+}
+@media (min-width: 768px) and (max-width: 991px){
+	.touchpoint_list li{
+		width:20%;
+	}
+	.site_monitoring_list li{
+		width:33.33%;
+	}
+	.site_monitoring_list li:nth-of-type(4),
+	.site_monitoring_list li:nth-of-type(5){
+		width:50%;
+	}
+}
+@media (max-width: 991px){
+	.sm_text_center{
+		text-align:center;
+	}
+	.topbar > .container{
+		overflow:hidden;
+	}
+	.navigation-button{
+		display:block;
+		background:#ff8400;	
+		width:320px;
+		text-align:center;
+		margin:0 auto;
+		padding:10px 0;
+	}
+	.navigation-button i{
+		font-size:2.5em;
+		color:#fff;
+	}
+	.navigation-button i.fa-bars{display:none;}
+	
+	ul.main_content_navigations li{
+		float:none;
+		margin:0;
+	}
+	ul.main_content_navigations li a{
+		display:block;
+	}
+	#wrapper_ul_lead_to_customer ul.main_content_navigations{margin-bottom:0;}
+	
+	/**/
+	.dedicated-menu .navigation-button{
+		float:right;
+		width:100px;
+	}
+	.dedicated-menu .wrapper-dropdown{
+		width:180px;
+	}
+	.dedicated-menu ul.main_content_navigations{
+		width:100%;	
+	}
+	.dedicated-menu ul.main_content_navigations li a{
+		display:inline-block;
+		width:280px;
+	}
+	/*.wrapper-dropdown*/
+	.wrapper-dropdown{margin-bottom:50px;}
+	.dedicated-menu .wrapper-dropdown{
+		margin:7px 0 0;
+	}
+	
+	/*#call_and_started*/
+	#call_and_started:before,
+	#call_and_started:after{
+		width:100%;
+		height:50%;
+	}
+	#call_and_started:before{
+		top:0;
+		background:#4e4e4e;
+	}
+	#call_and_started:after{
+		top:50%;
+		background:#f46200;
+	}
+	#call_and_started .css_modify{
+		margin-top:10%;
+	}
+	
+	#middle_divider {
+		margin-bottom:30px;
+	}
+	#middle_divider:after{display:none;}
+	#webinar ul{margin-top:30px;}
+	
+	.analytical_detail_division p{padding:0 20px;}
+	
+	/*zendesk*/
+	.wrapper_zendesk h1 img{
+		top:15px;
+		margin-bottom:20px;
+	}
+	.wrapper_sugarCRM .start_wrapper a{
+		margin-top:10px;
+	}
+	.wrapper_sugarCRM .download-bar span{
+		line-height:2;
+	}
+	
+	
+	/*kickstarter page*/
+	.dedicated_team{
+		display:block;
+	}
+	.dedicated_team ul{
+		display:inline-block;
+	}
+	
+	/*#analyticsMetrics{height:auto;}*/
+	
+	/*.verticleCenteringPlugin*/
+	/*.verticleCenteringPlugin{margin-top:20px !important}*/
+}
+@media (min-width: 768px) and (max-width: 991px){
+	.analyticsMetricsMiddleArea ul li a{margin:30px 8px;}
+}
+/* ==============================================================================
+/* ====== SMALL DESKTOP + MEDIUM DESKTOP
+/* ============================================================================= */
+@media (min-width: 992px) {
+	/*paading control*/
+	.paddingRightZero{padding-right:0;}
+	.paddingLeftZero{padding-left:0;}
+	.paddingZero{padding:0;}	
+	.navigation-button{display:none;}
+	.dedicated-menu{
+		height:64px;	
+	}
+}
+@media (min-width: 992px) and (max-width: 1199px){
+	ul.main_content_navigations li a {
+		padding:12px 8px;
+		font-size:0.9em;
+	}
+	.dedicated-menu ul.main_content_navigations li a{
+		padding: 8px 8px;
+		font-size:0.82em;
+	}
+	.dedicated-menu .wrapper-dropdown{
+		width:200px;
+		font-size:0.85em;
+	}
+	.analyticsMetricsMiddleArea ul li a{margin:30px 15px;}
+	#call_and_started ul li a {padding:12px 4px;}
+	
+	/*kickstarter page*/
+	.dedicated_team li .dedicated_team_image img{
+		width:74px;	
+	}
+}
+@media (max-width: 1199px){
+	#top_bar_navigation_menu{
+		max-height:400px;
+		overflow-y:auto;
+		padding-bottom:100px
+	}
+	
+	.describe_in_detail_panel_division h3,
+	.describe_in_detail_panel_division p{
+		padding-left:10px;
+		padding-right:10px;
+	}
+	
+	#carousel-in-landing_pages_and_forms .container{
+		padding:0 40px; 
+	}
+	
+	/*analyticsMetrics video div height control*/
+	/*#analyticsMetrics{height:auto; max-height:unset;}*/
+}
+@media (min-width: 768px) and (max-width: 1199px){
+}
+/* ==============================================================================
+/* ====== COMMON STANDARD DESKTOP
+/* ============================================================================= */
+@media (min-width: 1200px) {
+	/*.detail-panel-one-carousel-arrow .carousel-control.left{
+		left:-50px;
+	}
+	.detail-panel-one-carousel-arrow .carousel-control.right{
+		right:-50px;
+	}*/
+	.dedicated-menu ul.main_content_navigations li{
+		margin-right:5px;
+	}
+	.dedicated-menu ul.main_content_navigations li a{
+		padding:8px 6px;	
+	}
+	#detail_panel2 .dedicated-menu ul.main_content_navigations li a{
+		padding:8px 20px;
+	}
+	.detail-panel-one-carousel-arrow .carousel-control {
+		font-size:3em;
+	}
+}
+@media (min-width: 1360px) {
+	.carousel-inner{
+		padding:0;
+	}
+	.detail-panel-one-carousel-arrow .carousel-control.left{
+		left:-70px;
+	}
+	.detail-panel-one-carousel-arrow .carousel-control.right{
+		right:-70px;
+	}
+}
+
+/* ==============================================================================
+/* ====== LARGE DESKTOP
+/* ============================================================================= */
+@media (min-width: 1600px) {
+	
+}
+
+/* ==============================================================================
+/* ====== EXTRA LARGE RETINA
+/* ============================================================================= */
+@media (min-width: 1900px) {
+	
+}
+
+
+/* ==============================================================================
+/* ====== (ORIENTATION PORTRAIT ONLY) TOUCH ENABLED ELEMENTS & STYLES
+/* ============================================================================ */
+
+@media only screen and (orientation: portrait) {}
+
+
+/* ==============================================================================
+/* ====== (HIGH RES ONLY 1.5x PIX RATIO) HIGH RESOLUTION ELEMENTS & STYLES
+/* ============================================================================ */
+
+@media  (min--moz-device-pixel-ratio: 1.5),(-o-min-device-pixel-ratio: 32),
+(-webkit-min-device-pixel-ratio: 1.5),(min-device-pixel-ratio: 1.5),
+(min-resolution: 144dpi),(min-resolution: 1.5dppx) {}
+
+
+/* ==============================================================================
+/* ====== (RETINA ONLY 2x PIX RATIO) RETINA RESOLUTION ELEMENTS & STYLES
+/* ============================================================================ */
+
+@media only screen and (-webkit-min-device-pixel-ratio: 2),only screen and (min-device-pixel-ratio: 2) {}
+
+
+/*control looking in special breaking poing and device width*/
+@media (max-width: 1230px) and (min-width: 768px){
+	#top_header .middle_area h2{font-size:4.2em;}
+	#top_header .middle_area h3 {font-size:1.5em;}
+}

@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Real Estate Web Application Case Study</title>
+    <style>
+        :root {
+            --primary: #1a2a3a;
+            --accent: #c5a059;
+            --text: #4a4a4a;
+            --light-bg: #fafafa;
+            --white: #ffffff;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Playfair Display', serif; /* For headings */
+            font-family: 'Montserrat', sans-serif; /* Fallback to clean sans */
+            background-color: var(--white);
+            color: var(--text);
+            line-height: 1.8;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* Using a clean sans-serif for body text */
+        p, li, div {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 80px 20px;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .tag {
+            display: inline-block;
+            background: var(--light-bg);
+            border: 1px solid #ddd;
+            padding: 5px 15px;
+            font-size: 0.75rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 20px;
+            color: var(--accent);
+        }
+
+        h1 {
+            font-size: 3rem;
+            color: var(--primary);
+            margin-bottom: 20px;
+            line-height: 1.1;
+        }
+
+        .intro-text {
+            font-size: 1.2rem;
+            color: #777;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        section {
+            margin-bottom: 70px;
+        }
+
+        h2 {
+            font-size: 1.8rem;
+            color: var(--primary);
+            margin-bottom: 25px;
+            position: relative;
+            padding-bottom: 10px;
+        }
+
+        h2::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 50px;
+            height: 3px;
+            background-color: var(--accent);
+        }
+
+        h3 {
+            font-size: 1.3rem;
+            color: var(--primary);
+            margin: 30px 0 15px 0;
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        ul li {
+            position: relative;
+            padding-left: 25px;
+            margin-bottom: 12px;
+        }
+
+        ul li::before {
+            content: "→";
+            position: absolute;
+            left: 0;
+            color: var(--accent);
+            font-weight: bold;
+        }
+
+        .highlight-box {
+            background-color: var(--primary);
+            color: var(--white);
+            padding: 40px;
+            border-radius: 4px;
+            margin: 40px 0;
+        }
+
+        .highlight-box h2 {
+            color: var(--accent);
+            border: none;
+        }
+
+        .highlight-box h2::after { display: none; }
+
+        .tech-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 30px;
+            margin-top: 30px;
+        }
+
+        .tech-item b {
+            display: block;
+            color: var(--accent);
+            margin-bottom: 5px;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+        }
+
+        .impact-metrics {
+            display: flex;
+            justify-content: space-between;
+            border-top: 1px solid #eee;
+            border-bottom: 1px solid #eee;
+            padding: 30px 0;
+            margin-top: 40px;
+        }
+
+        .metric {
+            text-align: center;
+            flex: 1;
+        }
+
+        .metric span {
+            display: block;
+            font-size: 2rem;
+            font-weight: bold;
+            color: var(--primary);
+        }
+
+        .metric label {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            color: var(--accent);
+            letter-spacing: 1px;
+        }
+
+        header h1 span{
+            font-size: 14px;
+            padding: 15px;
+        }
+        .tech-item a{
+            margin: 10px 0;
+            padding: 10px 15px;
+            background: #fcf996;
+            display: inline-block;
+            border-radius: 8px;
+            text-decoration: none;
+            transition: all 0.5s;
+        }
+        .tech-item a:hover{
+            background: #94ffc1;
+        }
+
+        @media (max-width: 768px) {
+            h1 { font-size: 2.2rem; }
+            .impact-metrics { flex-direction: column; gap: 30px; }
+            .container { padding: 40px 20px; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <span class="tag">Full-Stack Development</span>
+        <h1>Architecting a High-Performance Real Estate Application</h1>
+        <p class="intro-text">Developing a custom digital ecosystem for property discovery, combining modern luxury design with meticulous functional engineering.</p>
+    </header>
+
+    <section>
+        <h2>Executive Summary</h2>
+        <p>The modern real estate market demands speed, visual clarity, and flawless utility. This project focused on developing a custom real estate web platform that replaces static listings with a dynamic, user-centric application. By marrying a high-end aesthetic with an intuitive UI, the platform offers prospective buyers an effortless browsing experience while maximizing lead capture for agents.</p>
+    </section>
+
+    <section>
+        <h2>The Challenge</h2>
+        <p>Real estate platforms require the elegant display of large datasets without overwhelming the user. Key hurdles included:</p>
+        <ul>
+            <li><strong>Data-Heavy Layouts:</strong> Balancing extensive property specs without visual clutter.</li>
+            <li><strong>Friction in Navigation:</strong> Overcoming slow map loading and complex filtering paths.</li>
+            <li><strong>Mobile Adaptability:</strong> Maintaining high functionality for map views and galleries on mobile.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>The Technical Solution</h2>
+        
+        <h3>1. Advanced Filtering Engine</h3>
+        <p>Engineered a multi-criteria search engine allowing users to narrow properties by location, price trajectory, and custom tags. Used asynchronous data fetching to update results without page reloads.</p>
+
+        <h3>2. Immersive Responsive UI</h3>
+        <p>Designed a high-contrast interface using generous whitespace and premium typography. Developed a fluid grid system to ensure image carousels and interactive maps scale perfectly.</p>
+
+        <h3>3. Meticulous Functional Engineering</h3>
+        <p>Created dynamic property profiles that segment specifications, neighborhood insights, and contact forms. Optimized Core Web Vitals to ensure lightning-fast load times.</p>
+    </section>
+
+    <section class="highlight-box">
+        <h2>Impact & Performance</h2>
+        <div class="impact-metrics">
+            <div class="metric">
+                <span>+45%</span>
+                <label>User Engagement</label>
+            </div>
+            <div class="metric">
+                <span>&lt; 1.2s</span>
+                <label>Interactivity Time</label>
+            </div>
+            <div class="metric">
+                <span>60%</span>
+                <label>Lead Conversion</label>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>Tech Stack</h2>
+        <div class="tech-grid">
+            <div class="tech-item">
+                <b>UX/UI Design</b>
+                Figma, High-Fidelity Prototyping
+            </div>
+            <div class="tech-item">
+                <b>Frontend</b>
+                HTML5, Sass, Tailwind CSS
+            </div>
+            <div class="tech-item">
+                <b>Functionality</b>
+                JavaScript (ES6+), REST APIs
+            </div>
+            <div class="tech-item">
+                <b>Performance</b>
+                WebP Optimization, Lazy Loading
+            </div>
+            <div class="tech-item">
+                <b>Live View</b>
+                <a href="aa3/index.html" target="_blank">Live Preview</a>
+            </div>
+        </div>
+    </section>
+</div>
+
+</body>
+</html>

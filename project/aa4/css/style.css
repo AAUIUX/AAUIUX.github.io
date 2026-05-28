@@ -1,0 +1,423 @@
+/*
+**Css in love for Peach Land Services
+**Coded by Ariful Ahsan Omi
+*/
+
+/*
+font-family: 'Roboto', sans-serif;
+font-family: 'Raleway', sans-serif;
+*/
+
+body{
+	font-family: 'Roboto', sans-serif;
+}
+h1, h2, h3, h4{
+	font-family: 'Roboto', sans-serif;
+	font-weight: 700;
+}
+h3.our_states{
+	text-align: center;
+	margin-top: 70px;
+	//background: #f1f1f1;
+	padding: 30px 15px;
+	position: relative;
+	font-weight: 400;
+	-webkit-transform: rotate(-15deg);
+	transform: rotate(-15deg);
+}
+.our_specialize{
+	margin-top: 80px;
+	position: relative;
+	max-width: 150px;
+	margin: 50px auto 20px;
+}
+.logo{
+	padding: 25px 0;
+	text-align: center;
+	max-width: 700px;
+	margin:0 auto;
+}
+.logo img{
+	margin: 0 auto;
+}
+
+
+/*============
+navigation
+============*/
+.remove-extra-margin{
+	font-size: 0px;
+	letter-spacing: 0px;
+	word-spacing: 0px;
+}
+.navigation{
+	background: #e9e9e9;
+	text-align: center;
+}
+.navigation ul{
+	margin: 0;
+	padding: 0;
+	display: inline-block;
+}
+.navigation ul li{
+	list-style: none;
+	float: left;
+}
+.navigation ul li a{
+	display: block;
+	padding: 15px 25px;
+	font-size: 18px;
+	color: #4d4e4e;
+}
+.navigation ul li a:hover,
+.navigation ul li a.active{
+	color: #e47d25;
+	text-decoration: none;
+}
+
+/*===================
+===homepage-wrapper
+====================*/
+.homepage-wrapper{
+	padding-top: 15px;
+}
+.home-text{
+	background: #f1f1f1;
+	padding: 25px 15px;
+}
+
+.home-img-1{
+	margin-bottom: 15px;
+}
+.home-img-2{
+	margin-bottom: 15px;
+}
+
+.we-provide-solutions{
+	margin-top: 10px;
+}
+.home-box{
+	padding: 0 50px;
+	margin-bottom: 30px;
+}
+.home-box1,
+.home-box5{
+	background: #16274e;
+	color: #fff;
+}
+.home-box2,
+.home-box3{
+	background: #f1f1f1;
+}
+.home-box4{
+	background: #e47d25;
+	color: #fff;
+}
+.home-box h3{
+	margin: 0;
+	font-size: 21px;
+	position: relative;
+	line-height: 1.5;
+}
+.home-box p{
+	margin: 0;
+	font-size: 17px;
+	position: relative;
+	line-height: 1.5;
+}
+
+.home-box5 p{
+	font-size: 21px;
+}
+.graph-box{
+	margin: 0 0 20px 0;
+}
+.aapl-box{
+	padding: 0 40px;
+}
+/*===========
+=====footer
+============*/
+.footer{
+	background: #f1f1f1;
+	margin-top: 15px;
+	padding: 20px 0 0;
+}
+.footer h3{
+	font-size: 16px;
+	color: #e47d25;
+}
+ul.footer-sitemap{
+	padding: 0 0 0 5px;
+}
+ul.footer-sitemap li{
+	list-style: none;
+}
+.footer a{
+	color: #2E5568;
+}
+.footer a:hover{
+	color: #e47d25;
+	text-decoration: none;
+}
+.footer h4{
+	font-size: 15px;
+	color: #91c03e;
+}
+.footer-logo{
+	margin: 15px auto;
+}
+.footer-contact h3:nth-of-type(2){
+	margin: 15px 0 5px 0;
+}
+.footer-bottom{
+	text-align: center;
+	margin-top: 20px;
+	padding: 10px 0;
+	background: #ddd;
+	color: #444;
+}
+.footer-bottom p{
+	margin: 0;
+}
+.landscape-photo{
+	font-size: 13px;
+	font-style: italic;
+	text-align: center;
+	color: #777;
+}
+
+
+
+/*=================
+======about-wrapper
+=================*/
+.about-wrapper{
+	margin-top: 15px;
+}
+.about-img-5{
+	margin-top: 15px;
+}
+
+.about-us-texts{
+	
+}
+.about-us-texts h3{
+	font-size: 21px;
+	color: #16274e;
+	text-align: center;
+	background: #f1f1f1;
+	padding: 20px 15px;
+}
+.about-us-texts h3 span{
+	color: #91c03e;
+}
+.about-us-texts p{
+	font-size: 17px;
+	line-height: 1.75;
+	color: #666;
+}
+.about-us-texts p:first-letter{
+	margin-left: 40px;
+	font-size: 25px;
+	color: #91c03e;
+}
+.about-us-texts p.no-bold:first-letter{
+	margin-left: 0px;
+}
+
+.about-slider{
+	max-width: 600px;
+	margin: 30px auto 10px;
+}
+/*=============
+===Contact Us
+==============*/
+.page-title{
+	background: url(../img/contact-bg.jpg) no-repeat;
+	background-size: cover;
+	padding: 30px 0;	
+}
+.page-title h3{
+	margin: 30px 0;
+	color: #fff;
+}
+ul.contact-info{
+	padding: 25px 0;
+}
+ul.contact-info h3{
+	margin-top: 30px;
+}
+ul.contact-info li{
+	list-style: none;
+}
+ul.contact-info li a{
+	font-size: 16px;
+	color: #0077B5;
+}
+ul.contact-info li a i{
+	font-size: 1.2em;
+	margin-right: 10px;
+}
+ul.contact-info li a:hover{
+	color: #263943;
+}
+.contact-address{
+	padding: 25px 0;
+}
+
+.contact-address h3{
+	color: #91c03e;
+	font-weight: 400;
+}
+
+.contact-address .call-number,
+.contact-address .fax{
+	color: #e47d25;
+}
+.contact-address .call-number i,
+.contact-address .fax i{
+	margin-right: 10px;
+}
+
+
+/*============
+===Services
+============*/
+.services-text{
+	text-align: center;
+	margin-top: 20px;
+	margin-bottom: 80px;
+	font-size: 16px;
+}
+.services-text h3{
+	color: #91c03e;
+}
+.services-text .we-provide{
+	font-size: 18px;
+	color: #e47d25;	
+}
+.service-lists{
+	text-align: left;
+	padding-left: 25px;
+	margin-bottom: 50px;
+}
+.service-lists h4{
+	color: #2E5568;	
+}
+.service-lists h4 i{
+	color: #e47d25;
+	margin-right: 7px;
+}
+.service-lists p{
+	text-align: center;
+}
+.our_team p{
+	font-size: 19px;
+}
+.our_team p:nth-of-type(2){
+	color: #91c03e;
+	font-weight: bold;	
+}
+.services-slider{
+	max-width: 700px;
+	margin: 0 auto;
+}
+.services-images img{
+	max-width: 100%;
+	height: auto;
+}
+
+.ef-year{
+	background: #ddd;
+	padding: 25px;
+	margin: 30px 0;
+	text-align: center;
+}
+.ef-year h2{
+	font-size: 16px;
+	font-weight: 400;
+}
+.ef-year h3{
+	font-size: 15px;
+	font-weight: 400;
+}
+
+
+/*=================
+=== All Media Queries
+==================*/
+@media (max-width: 400px) {
+}
+@media (max-width: 560px) {
+	.navigation ul li{
+		width: 50%;
+		border: 1px solid #e1e1e1;
+	}
+}
+@media (max-width: 767px) {
+	.home-box h3,
+	.home-box p{
+		padding: 80px 0;
+	}
+}
+@media (min-width: 768px) {
+	.home-box{
+		height: 350px;
+	}
+	.home-box5{
+		height: 250px;
+	}
+	.home-box h3,
+	.home-box p{
+		top: 50%;
+		-ms-transform: translateY(-50%);
+		-o-transform: translateY(-50%);
+		-moz-transform: translateY(-50%);
+		-webkit-transform: translateY(-50%);
+		transform: translateY(-50%);
+	}
+}
+
+/*======================
+===== for tablet devices
+=======================*/
+@media (min-width: 768px) and (max-width: 991px) {
+}
+
+/*======================
+===== for desktop > 991px
+=======================*/
+@media (max-width: 991px) {
+	.footer-logo{
+		max-width: 200px;
+	}
+}
+@media (min-width: 992px) {
+	
+}
+
+/*=============================
+===== for desktop > 991px to 1199px
+==============================*/
+@media (min-width: 992px) and (max-width: 1199px) {
+	
+}
+
+/*===========================
+===== for large desktop > 1199px
+============================*/
+@media (min-width: 1200px) {
+	.navigation ul li a{
+		padding: 15px 60px;
+	}
+}
+
+/*======================
+===== for Retina > 1921px
+=======================*/
+@media (min-width: 1921px) {
+	.homepage-wrapper .img-responsive{
+		width: 100%;
+	}
+}

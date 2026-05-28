@@ -1,0 +1,232 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Peach Energy & Land Services - Case Study</title>
+    <style>
+        :root {
+            --peach-primary: #2d3436;
+            --peach-accent: #d35400; /* Energy/Earth tone */
+            --peach-bg: #fdfcfb;
+            --text-dark: #2d3436;
+            --text-light: #636e72;
+            --white: #ffffff;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+            background-color: var(--peach-bg);
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 60px 20px;
+        }
+
+        header {
+            border-left: 8px solid var(--peach-accent);
+            padding-left: 30px;
+            margin-bottom: 60px;
+        }
+
+        .client-name {
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-size: 0.9rem;
+            color: var(--peach-accent);
+            font-weight: bold;
+        }
+
+        h1 {
+            font-size: 2.8rem;
+            line-height: 1.2;
+            margin: 10px 0;
+            color: var(--peach-primary);
+        }
+
+        section {
+            margin-bottom: 50px;
+        }
+
+        h2 {
+            font-size: 1.5rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 20px;
+            color: var(--peach-primary);
+            display: flex;
+            align-items: center;
+        }
+
+        h2::after {
+            content: "";
+            flex: 1;
+            height: 1px;
+            background: #ddd;
+            margin-left: 20px;
+        }
+
+        h3 {
+            font-size: 1.2rem;
+            margin: 25px 0 10px;
+            color: var(--peach-accent);
+        }
+
+        p {
+            margin-bottom: 15px;
+            color: var(--text-light);
+        }
+
+        ul {
+            list-style: none;
+            margin-bottom: 20px;
+        }
+
+        ul li {
+            padding: 8px 0;
+            border-bottom: 1px solid #f0f0f0;
+            color: var(--text-light);
+        }
+
+        ul li strong {
+            color: var(--text-dark);
+        }
+
+        .data-card {
+            background: var(--white);
+            border: 1px solid #eee;
+            padding: 30px;
+            border-radius: 4px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.02);
+        }
+
+        .tech-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 20px;
+        }
+
+        .tech-tag {
+            background: var(--peach-primary);
+            color: var(--white);
+            padding: 5px 15px;
+            font-size: 0.85rem;
+            border-radius: 2px;
+        }
+
+        .impact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 20px;
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        .impact-item b {
+            display: block;
+            font-size: 1.5rem;
+            color: var(--peach-accent);
+        }
+        .tech-item a{
+            margin: 10px 0;
+            padding: 10px 15px;
+            background: #fcf996;
+            display: inline-block;
+            border-radius: 8px;
+            text-decoration: none;
+            transition: all 0.5s;
+        }
+        .tech-item a:hover{
+            background: #94ffc1;
+        }
+
+        @media (max-width: 768px) {
+            h1 { font-size: 2rem; }
+            .impact-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <div class="client-name">Peach Energy & Land Services, Inc.</div>
+        <h1>Digital Transformation for the Energy & Commodities Sector</h1>
+    </header>
+
+    <section>
+        <h2>The Project Overview</h2>
+        <p>In the high-stakes energy industry, accuracy and trust are the ultimate currencies. For <strong>Peach Energy & Land Services</strong>, I designed and developed a bespoke web platform that serves as both a high-end brand showcase and a real-time data resource for industry stakeholders monitoring oil, gas, and land assets.</p>
+    </section>
+
+    <section class="data-card">
+        <h2>The Challenge</h2>
+        <p>The energy sector requires a digital presence that conveys technical expertise. The primary hurdles included:</p>
+        <ul>
+            <li><strong>Live Data Display:</strong> Integrating volatile market data (WTI Crude, Brent, Natural Gas) into a clean, readable UI.</li>
+            <li><strong>Dual-Purpose Navigation:</strong> Balancing technical commodity tools with a professional overview of land services.</li>
+            <li><strong>Field Accessibility:</strong> Ensuring performance remained high for users accessing the site from remote field locations.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Technical Execution</h2>
+        
+        <h3>1. Modern UI & Industry Authority</h3>
+        <p>Developed a professional visual language using earth tones and high-readability typography to reflect the company’s core business in Texas land management and energy consulting.</p>
+
+        <h3>2. Real-Time Market Integration</h3>
+        <p>Meticulously coded custom API hooks to display real-time pricing for Crude Oil, Natural Gas, and other commodities, providing immediate value to visitors and stakeholders.</p>
+
+        <h3>3. Mobile-First Engineering</h3>
+        <p>Ensured that complex market tables and tickers remain fully responsive, allowing users to track commodities seamlessly on any device while in the office or in the field.</p>
+    </section>
+
+    <section>
+        <h2>Results & Impact</h2>
+        <div class="impact-grid">
+            <div class="impact-item">
+                <b>Real-Time</b>
+                <p>Market Data Delivery</p>
+            </div>
+            <div class="impact-item">
+                <b>Optimized</b>
+                <p>Field Performance</p>
+            </div>
+            <div class="impact-item">
+                <b>Seamless</b>
+                <p>Responsive UI</p>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>Core Tech Stack</h2>
+        <div class="tech-list">
+            <span class="tech-tag">Figma UI/UX</span>
+            <span class="tech-tag">HTML5 / CSS3</span>
+            <span class="tech-tag">JavaScript (ES6+)</span>
+            <span class="tech-tag">RESTful API Hooks</span>
+            <span class="tech-tag">Asset Optimization</span>
+        </div>
+        <div class="tech-item">
+            <b>Live View</b>
+            <a href="aa4/index.html" target="_blank">Live Preview</a>
+        </div>
+    </section>
+</div>
+
+</body>
+</html>

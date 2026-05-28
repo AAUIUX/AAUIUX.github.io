@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Contact</title>
+  <meta charset="utf-8">
+  <meta name = "format-detection" content = "telephone=no" />
+  <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" href="css/grid.css">
+  <link rel="stylesheet" href="css/stellar.css">
+  <link rel="stylesheet" href="css/camera.css">
+  <link rel="stylesheet" href="css/touchTouch.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="customize/custom.css">
+  <script src="js/jquery.js"></script>
+  <script src="js/jquery-migrate-1.2.1.js"></script>
+  <script src="js/camera.js"></script>
+  <script src="js/touchTouch.jquery.js"></script>
+  <!--[if (gt IE 9)|!(IE)]><!-->
+  <script src="js/camera-mobile.js"></script>
+  <script src="js/wow/wow.js"></script>
+  <script src="customize/bootstrap.min.js"></script>
+  <script>
+    $(document).ready(function () {
+      if ($('html').hasClass('desktop')) {
+        new WOW().init();
+      }
+    });
+  </script>
+  <!--<![endif]-->
+  <script>
+    $(document).ready(function () {
+      $('#camera_wrap').camera({
+        loader: true,
+        pagination: true,
+        minHeight: '400px',
+        thumbnails: false,
+        height: '47.57575757575758%',
+        caption: true,
+        navigation: false,
+        fx: 'simpleFade',
+        onLoaded: function() {
+          $('.slider-wrapper')[0].style.height = 'auto';
+        }
+      });
+	   $('#camera_wrap').cameraStop();
+	   
+	   $('#camera_carousel').camera({
+        loader: true,
+        pagination: true,
+        minHeight: '500px',
+        thumbnails: false,
+        height: '47.57575757575758%',
+        caption: true,
+        navigation: true,
+        fx: 'scrollLeft',
+      });
+	  
+	  
+	  
+	  /*$('#about_carousel').camera({
+		  loader: true,
+		  pagination: true,
+		  minHeight: '500px',
+		  thumbnails: true,
+		  height: '47.57575757575758%',
+		  caption: true,
+		  navigation: true,
+		  fx: 'scrollLeft, scrollRight',
+        });*/
+		
+    });
+  </script>
+  <script src="http://maps.googleapis.com/maps/api/js?key=AIzaSyDY0kkJiTPVd2U7aTOAwhc9ySH6oHxOIYM&sensor=false"></script>
+  <!--[if lt IE 9]>
+  <script src="js/html5shiv.js"></script>
+  <div id="ie6-alert" style="width: 100%; text-align:center;">
+    <img src="http://beatie6.frontcube.com/images/ie6.jpg" alt="Upgrade IE 6" width="640" height="344" border="0" usemap="#Map" longdesc="http://die6.frontcube.com" />
+    <map name="Map" id="Map"><area shape="rect" coords="496,201,604,329" href="http://www.microsoft.com/windows/internet-explorer/default.aspx" target="_blank" alt="Download Interent Explorer" /><area shape="rect" coords="380,201,488,329" href="http://www.apple.com/safari/download/" target="_blank" alt="Download Apple Safari" /><area shape="rect" coords="268,202,376,330" href="http://www.opera.com/download/" target="_blank" alt="Download Opera" /><area shape="rect" coords="155,202,263,330" href="http://www.mozilla.com/" target="_blank" alt="Download Firefox" />
+      <area shape="rect" coords="35,201,143,329" href="http://www.google.com/chrome" target="_blank" alt="Download Google Chrome" />
+    </map>
+  </div>
+  <![endif]-->
+</head>
+
+
+<body class="contact">
+
+<!--========================================================
+                          HEADER
+=========================================================-->
+<header id="header">
+  <div id="stuck_container">
+    <div class="container">
+      <div class="row">
+        <div class="grid_12">
+          <div class="wrapper">
+            <h1>
+              <a href="index.html"><img src="images/logo.png" alt="logo" />
+              </a>
+            </h1>
+            <nav>
+              <ul class="sf-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a>
+                  <!--<ul>
+                    <li><a href="#">Lorem ipsum</a></li>
+                    <li><a href="#">Conse ctetur</a>
+                      <ul>
+                        <li><a href="#">Pellentesque sed</a></li>
+                        <li><a href="#">Aliquam congue ferm</a></li>
+                        <li><a href="#">Mauris accum</a></li>
+                      </ul>
+                    </li>
+                    <li><a href="#">Do eiusmod</a></li>
+                    <li><a href="#">Incididunt</a></li>
+                    <li><a href="#">Et dolore</a></li>
+                    <li><a href="#">Ut enim ad minim</a></li>
+                  </ul>-->
+                </li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="#">TRC Territory</a></li>
+                <li><a href="#">New Fujitsu Products</a></li>
+                <li class="current"><a href="contact.html">Contact</a></li>
+              </ul>
+              <div class="clearfix"></div>
+            </nav>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+
+<!--========================================================
+                          CONTENT
+=========================================================-->
+<section id="content">
+  
+  <div class="slider_area"  id="slider-in-contact">
+  	
+    
+    <div class="slider_caption">
+    	
+        <div class="container">
+        	
+        	<div class="row">
+            	<div class="grid_6">
+                	<h2 class="fadeInDown wow"  data-wow-duration="1s" data-wow-delay="0.1s">Contact</h2>
+                    <h2 class="fadeInDown wow"  data-wow-duration="1s" data-wow-delay="0.1s">Information</h2>
+                    <div class="clearfix"></div>
+                    <div id="googleMap"></div>
+                    
+                    <h4>11258 MONARCH ST, SUITE M</h4>
+                    <h4>GARDER GROVE, CA 92841</h4>
+                    <div class="clearfix"></div>
+                    <p>Freephone: &nbsp; (714) 379-4994</p>
+                    <p>FAX: &nbsp; (714) 379-4992</p>
+                    <p>Email: &nbsp; mall@trcsales.com</p>
+                    
+                </div>
+                
+                <div class="grid_6">
+                	<h2 class="fadeInUp wow"  data-wow-duration="1s" data-wow-delay="0.2s">Contact</h2>
+                    <h2 class="fadeInUp wow"  data-wow-duration="1s" data-wow-delay="0.2s">Form</h2>
+                    <div class="clearfix"></div>
+                    <div id="contact_form">
+                    	<form role="form" action="" method="post">
+                                <div class="form-group">
+                                    <input type="text" name="name" class="form-control" placeholder="Name *:" required>
+                                </div>
+                                <div class="form-group">
+                                    <input type="email" name="email" class="form-control" placeholder="Email *:" required>
+                                </div>
+                                <div class="form-group">
+                                    <input type="tel" name="phone" class="form-control" placeholder="Phone:">
+                                </div>
+                                <div class="form-group">
+                                    <textarea class="form-control" rows="10" placeholder="Message:"></textarea>
+                                </div>
+                                <div class="form-group">
+                                    <input type="submit" class="submit pull-right" value="SEND">
+                                </div>
+                                
+                        </form>
+                    </div>
+                    
+                </div>
+                
+            </div>
+        </div>
+        
+     </div>   
+    
+  </div><!-- end .slider_area -->
+  
+</section>
+
+
+<!--========================================================
+                          FOOTER
+=========================================================-->
+<footer id="footer">
+  <div class="stellar-block fourth" data-stellar-background-ratio="0.5">
+    <div class="wrapper">
+      <div class="container">
+        <div class="row">
+          <div class="grid_9">
+            <ul class="footer_menu wow fadeInDown" data-wow-duration="1s" data-wow-delay="0.1s">
+              <li class="current">
+                <a href="index.html">Home</a>
+              </li>
+              <li>
+                <a href="about.html">About Us</a>
+              </li>
+              <li>
+                <a href="products.html">Products</a>
+              </li>
+              <li>
+                <a href="#">TRC Territory</a>
+              </li>
+              <li>
+                <a href="#">New Fujitsu Products</a>
+              </li>
+              <li>
+                <a href="contact.html">Contact</a>
+              </li>
+            </ul>
+            <p class="wow fadeIn" data-wow-duration="1s" data-wow-delay="0.2s">Lorem ipsum dolor sit amet conse ctetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Lorem ipsum dolor sit amet.</p>
+          </div>
+          <div class="grid_3">
+            <ul class="socials1 wow fadeInDown" data-wow-duration="1s" data-wow-delay="0.3s">
+              <li>
+                <span class="socials-triangle1"></span><a href="#"><i class="fa fa-facebook"></i></a>
+              </li>
+              <li>
+                <span class="socials-triangle2"></span><a href="#"><i class="fa fa-twitter"></i></a>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="row">
+          <div class="grid_12">
+            <div class="privacy-block wow fadeInUp" data-wow-duration="1s" data-wow-delay="0.4s">
+              <a href="index.html">TRC Sales</a> &copy; <span id="copyright-year"></span> 
+               Website by<a rel="nofollow" href="http://www.vuria.com" target="_blank">Vuria</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+<script src="customize/custom.js"></script>
+</body>
+</html>

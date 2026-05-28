@@ -1,0 +1,44 @@
+/*code writter by Ariful Ahsan*/
+
+
+/*IE and windows phone fixing*/
+@-webkit-viewport   { width: device-width; }
+@-moz-viewport      { width: device-width; }
+@-ms-viewport       { width: device-width; }
+@-o-viewport        { width: device-width; }
+@viewport           { width: device-width; }
+/*End IE and windows phone fixing*/
+
+
+img{
+	max-width:100%;
+	height:auto;
+}
+ul{padding-left:0;}
+a:hover{text-decoration:none;}
+.relative{position:relative;}
+
+
+/*starting main css*/
+#top_header{
+	background:#1a1508;
+	width:100%;
+	height:100%;	
+}
+#top_header .top_area{
+	width:100%;
+	height:80px;
+	padding:20px 0;	
+}
+#top_header .logo{
+	color : #fff;	
+}
+#top_header .logo i{
+	font-size:2.86em;
+	padding-right:1rem;
+	vertical-align:central;	
+}
+#top_header .logo span{
+	font-size:2.1428em;
+	text-transform:uppercase;	
+}

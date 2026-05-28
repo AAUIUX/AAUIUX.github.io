@@ -2864,7 +2864,9 @@ html.no-csstransitions .hero-content {
 }
 
 .folio-item__caption {
-  display: none;
+  min-height: 100px;
+  max-height: 100px;
+  text-overflow: ellipsis;
 }
 
 /* thumbnail
@@ -2981,6 +2983,9 @@ html.no-csstransitions .hero-content {
   position: absolute;
   top: 50%;
   left: -3rem;
+}
+.folio-item__project-link2{
+  left: 14rem;
 }
 
 .folio-item__project-link:hover,
